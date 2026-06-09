@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <ul>
+        <div class="left-nav">
+          <li class="brand-logo">
+            <img src="resource/others/spotify.svg" alt="Spotify Logo" />
+          </li>
+        </div>
+        <div class="right-nav">
+          <li><a class="options" href="#mainHome">Home</a></li>
+          <li><a class="options" href="#aboutSection">About</a></li>
+        </div>
+      </ul>
+    </nav>
+
+    <div id="mainHome"></div>
+
+    <div class="cantainer">
+      <div class="songList">
+        <h1><strong>Popular songs</strong></h1>
+        <div class="songs">
+          <div class="song-holder"></div>
+        </div>
+      </div>
+
+      <div class="playlistBanner">
+        <img id="bannerCover" src="resource/cover/maruti.png" />
+
+        <h2 id="bannerSongName">Maruti</h2>
+
+        <p id="bannerArtist">Rana</p>
+
+        <p id="bannerListeners">1.2M listeners</p>
+
+        <p id="bannerDuration">3:33</p>
+
+        <button id="bannerPlay">
+          <i class="fa-solid fa-circle-play"></i>
+        </button>
+      </div>
+
+      <div class="banner"></div>
+    </div>
+
+    <div class="greenBar" id="aboutSection">
+      <div class="aboutSection">
+        <h1>About This Project</h1>
+
+        <p>
+          This Spotify-inspired music player is my first major frontend project
+          built using HTML, CSS, and JavaScript. The project focuses on creating
+          a smooth and interactive music streaming experience with dynamic song
+          rendering, animated UI effects, responsive design, and synchronized
+          playback controls.
+        </p>
+
+        <div class="aboutFeatures">
+          <div class="featureBox">
+            <h3>Dynamic Song System</h3>
+
+            <p>Songs are generated automatically using JavaScript arrays.</p>
+          </div>
+
+          <div class="featureBox">
+            <h3>Responsive UI</h3>
+
+            <p>Layout adapts smoothly across different screen sizes.</p>
+          </div>
+
+          <div class="featureBox">
+            <h3>Interactive Experience</h3>
+
+            <p>
+              Includes animations, hover effects, progress controls, and live
+              updates.
+            </p>
+          </div>
+        </div>
+
+        <div class="creatorLine">
+          <p>
+            Designed and developed by
+            <strong>Keshav Bishnoi</strong>
+          </p>
+
+          <p class="contactLine">
+            For queries, feedback, or suggestions:
+
+            <a href="mailto:bishnoikeshav366@gmail.com" class="contactMail">
+              bishnoikeshav366@gmail.com
+            </a>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bottom">
+      <input
+        type="range"
+        name="range"
+        id="myProgressBar"
+        min="0"
+        value="0"
+        max="100"
+        step="0.001"
+      />
+      <div class="belowBottom">
+        <div class="songinfo">
+          <img id="giff" class="gif" src="resource/gif/music.gif" alt="" />
+        </div>
+        <div class="icons">
+          <button id="play-before">
+            <i class="fa-solid fa-backward"></i>
+          </button>
+
+          <button id="masterPlay">
+            <i class="fa-solid fa-circle-play"></i>
+          </button>
+
+          <button id="play-after">
+            <i class="fa-solid fa-forward"></i>
+          </button>
+        </div>
+
+        <div class="songinfo2">
+          <span class="currentSong"><strong>Maruti</strong></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hiddne"></div>
+
+    <script
+      src="https://kit.fontawesome.com/6f0c722965.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+  </body>
+  <div class="loader">
+    <div class="equalizer">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <img
+      class="loaderLogo"
+      src="resource/others/spotify.svg"
+      alt="Spotify Logo"
+    />
+  </div>
+</html>
